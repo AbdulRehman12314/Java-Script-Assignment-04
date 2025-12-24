@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+h1 {
+    margin-bottom: 8px;
+    font-size: 32px;
+}
+
+h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+/* Grid for top navigation buttons */
+.nav-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    border: none;
+    outline: none;
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 5px 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff512f, #f09819);
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+    background: linear-gradient(135deg, #f09819, #ff512f);
+}
+
+#output {
+    margin-top: 25px;
+    text-align: left;
+    background: rgba(0,0,0,0.25);
+    padding: 22px;
+    border-radius: 14px;
+    font-size: 14px;
+}
+
+input {
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.3);
+    width: 100%;
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255,255,255,0.7);
+}
+
+.problem-section {
+    display: none; /* Hidden by default */
+    animation: fadeIn 0.5s;
+}
+
+/* For list and select styling */
+ol { margin-left: 20px; }
+li { margin-bottom: 5px; }
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background: #fff;
+    color: #333;
+    font-size: 16px;
+    border: none;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

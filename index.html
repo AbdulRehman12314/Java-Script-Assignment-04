@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Assignment: 04</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>JavaScript Assignment: 04</h1>
+    <p class="subtitle">
+       Welcome to my JavaScript Assignment: 04 <br> (Chapters 14-16)
+    </p>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-grid">
+        <button onclick="showSection('task-basics')">1-6. Basic Arrays</button>
+        <button onclick="showSection('task-qual')">7. Qualifications</button>
+        <button onclick="showSection('task-scores')">8. Student Scores</button>
+        <button onclick="showSection('task-colors')">9. Color Manager</button>
+        <button onclick="showSection('task-sort')">10. Sorting</button>
+        <button onclick="showSection('task-cities')">11. Cities</button>
+        <button onclick="showSection('task-join')">12. Array Join</button>
+        <button onclick="showSection('task-fifo')">13. FIFO (Queue)</button>
+        <button onclick="showSection('task-lifo')">14. LIFO (Stack)</button>
+        <button onclick="showSection('task-phones')">15. Phone Makers</button>
+    </div>
+
+    <!-- Output Area -->
+    <div id="output">
+
+        <!-- Task 1-6: Basics -->
+        <div id="task-basics" class="problem-section">
+            <h3>Basic Declarations</h3>
+            <button onclick="runBasics()">Run Code</button>
+            <p id="basicsResult"></p>
+        </div>
+
+        <!-- Task 7: Qualifications -->
+        <div id="task-qual" class="problem-section">
+            <h3>Qualifications List</h3>
+            <button onclick="runQual()">Show List</button>
+            <div id="qualResult" style="text-align: left; margin-top: 10px;"></div>
+        </div>
+
+        <!-- Task 8: Student Scores -->
+        <div id="task-scores" class="problem-section">
+            <h3>Student Scores</h3>
+            <button onclick="runScores()">Calculate Scores</button>
+            <div id="scoresResult"></div>
+        </div>
+
+        <!-- Task 9: Colors (Interactive) -->
+        <div id="task-colors" class="problem-section">
+            <h3>Color Manipulation</h3>
+            <p style="margin-bottom: 10px;">Current Array: <br> <span id="colorDisplay" style="color: #ffd700; font-size: 1.1em;"></span></p>
+            
+            <input id="colorInput" placeholder="Color Name (e.g. Red)">
+            <input id="indexInput" placeholder="Index / Count (for f & g)" type="number">
+            
+            <div style="display: flex; gap: 5px; flex-wrap: wrap; justify-content: center;">
+                <button style="width: 48%;" onclick="addColor('start')">+ Add Start</button>
+                <button style="width: 48%;" onclick="addColor('end')">+ Add End</button>
+                <button style="width: 48%;" onclick="removeColor('start')">- Del Start</button>
+                <button style="width: 48%;" onclick="removeColor('end')">- Del End</button>
+                <button style="width: 100%;" onclick="addAtIndex()">+ Add at Index</button>
+                <button style="width: 100%;" onclick="deleteAtIndex()">- Del at Index</button>
+            </div>
+        </div>
+
+        <!-- Task 10: Sorting -->
+        <div id="task-sort" class="problem-section">
+            <h3>Score Sorting</h3>
+            <button onclick="runSort()">Sort Array</button>
+            <p id="sortResult"></p>
+        </div>
+
+        <!-- Task 11: Cities -->
+        <div id="task-cities" class="problem-section">
+            <h3>Selected Cities</h3>
+            <button onclick="runCities()">Copy List</button>
+            <p id="citiesResult"></p>
+        </div>
+
+        <!-- Task 12: Join -->
+        <div id="task-join" class="problem-section">
+            <h3>Array Join</h3>
+            <button onclick="runJoin()">Join Array</button>
+            <p id="joinResult"></p>
+        </div>
+
+        <!-- Task 13: FIFO -->
+        <div id="task-fifo" class="problem-section">
+            <h3>FIFO (Queue)</h3>
+            <button onclick="runFIFO()">Run Queue</button>
+            <p id="fifoResult"></p>
+        </div>
+
+        <!-- Task 14: LIFO -->
+        <div id="task-lifo" class="problem-section">
+            <h3>LIFO (Stack)</h3>
+            <button onclick="runLIFO()">Run Stack</button>
+            <p id="lifoResult"></p>
+        </div>
+
+        <!-- Task 15: Phones -->
+        <div id="task-phones" class="problem-section">
+            <h3>Phone Manufacturers</h3>
+            <button onclick="runPhones()">Generate Dropdown</button>
+            <div id="phonesResult" style="margin-top: 15px;"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
